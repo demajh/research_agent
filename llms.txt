@@ -1,0 +1,19 @@
+# research_agent
+
+> A LangGraph agent that monitors arXiv daily for new AI/ML papers, triages them against your research interests with
+> Claude, and, when a paper ships code, builds it in a network-disabled Docker container and runs a small benchmark.
+> Results arrive as a daily email digest. Python 3.11+, package `arxiv_method_agent`.
+
+## Start here
+
+- [README](https://raw.githubusercontent.com/demajh/research_agent/main/README.md): what it does, quick start, scheduling
+- [Agent guide](https://raw.githubusercontent.com/demajh/research_agent/main/AGENTS.md): running and changing it, for coding agents
+
+## Docs
+
+- [Architecture](https://raw.githubusercontent.com/demajh/research_agent/main/docs/architecture.md): the LangGraph pipeline
+- [Configuration](https://raw.githubusercontent.com/demajh/research_agent/main/docs/configuration.md): interests, keywords and credentials
+- [Benchmarking](https://raw.githubusercontent.com/demajh/research_agent/main/docs/benchmarking.md): the three-tier benchmarking policy and the sandbox
+- [LLM integration](https://raw.githubusercontent.com/demajh/research_agent/main/docs/llm-integration.md)
+- [Storage and email](https://raw.githubusercontent.com/demajh/research_agent/main/docs/storage-and-email.md)
+- [Production deployment](https://raw.githubusercontent.com/demajh/research_agent/main/docs/production-deployment.md)
